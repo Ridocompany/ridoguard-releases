@@ -4,8 +4,8 @@ Copyright (c) 2026 Ridoco. All rights reserved.
 Nothing in this file grants any right in RidoGuard's own code. The licences below cover
 only the components they name.
 
-RidoGuard ships other people's software inside it. Their licences require their
-copyright and permission notices to travel with every copy. The components are listed
+RidoGuard includes software made by others. Their licences require their copyright and
+permission notices to come with every copy. The components are listed
 below by licence. The full licence texts follow the list, in sections A to P.
 
 
@@ -94,7 +94,7 @@ WINDOWS SDK PROJECTION (section O)
 
 MICROSOFT .NET
 
-The .NET runtime is bundled with RidoGuard, so no separate install is needed. It is
+The .NET runtime comes with RidoGuard. There is nothing to install separately. It is
 distributed under the Microsoft .NET Library Licence.
 https://dotnet.microsoft.com/en-us/dotnet_library_license.htm
 Its own third-party notices:
