@@ -9,7 +9,7 @@ privacy and security tool by [Ridoco](https://ridoco.com).
 
     winget install RidoIT.RidoGuard
 
-Or [download the latest release](https://github.com/Ridocompany/ridoguard-releases/releases/latest) directly. That link always resolves to the newest version.
+Or [download the latest release](https://github.com/Ridocompany/ridoguard-releases/releases/latest) directly. That link always resolves to the newest version. What changed in each version is in the [changelog](CHANGELOG.md).
 
 RidoGuard turns off telemetry, blocks the Windows telemetry service and its helper programs in
 the firewall, hardens DNS and trims background services. Applying a profile, removing preinstalled apps and changing service presets
@@ -29,6 +29,8 @@ downloaded:
 
 Builds are not code-signed yet, so Windows SmartScreen warns on first run. Check the file against
 the published SHA256 before you run it.
+
+Updates are signed since 1.3.9. From that version on, RidoGuard installs an update only when its signature is valid.
 
 ## Issues and support
 
